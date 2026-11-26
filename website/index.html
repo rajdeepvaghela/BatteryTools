@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BatteryTools — Anti-theft alarm for your charger</title>
+  <meta name="description" content="BatteryTools triggers a loud alarm, sends an SMS and calls your trusted contact the moment your phone leaves its charger. Phone, Wear OS and home screen widgets." />
+  <meta name="theme-color" content="#070b12" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb--green"></span>
+    <span class="orb orb--blue"></span>
+    <span class="orb orb--violet"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top">
+        <img src="assets/icon.png" alt="" width="36" height="36" />
+        <span>Battery<b>Tools</b></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#features">Features</a>
+        <a href="#screens">Screens</a>
+        <a href="#how">How it works</a>
+        <a href="#wear">Wear OS</a>
+        <a href="#download" class="nav-cta">Download</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero container" id="top">
+      <div class="hero__copy">
+        <span class="pill reveal">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span id="releasePill">Latest release</span>
+        </span>
+
+        <h1 class="reveal">Your charger is the <span class="grad">tripwire</span>.</h1>
+
+        <p class="lead reveal">
+          BatteryTools sounds a loud alarm, sends an SMS and calls your trusted contact
+          the instant the charging cable is pulled. Your phone, your watch and your
+          home screen all stay on guard.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a class="btn btn--primary" href="#download">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 19h14" /></svg>
+            Get the APKs
+          </a>
+          <a class="btn btn--ghost" href="https://github.com/rajdeepvaghela/BatteryTools" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" /></svg>
+            View source
+          </a>
+        </div>
+
+        <ul class="hero__stats reveal">
+          <li><strong>3</strong><span>alert channels</span></li>
+          <li><strong>24/7</strong><span>background watch</span></li>
+          <li><strong>2</strong><span>APKs, one release</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__visual reveal">
+        <div class="phone phone--hero" data-lightbox="assets/screenshots/phone.jpg" data-caption="BatteryTools phone app">
+          <div class="phone__punch" aria-hidden="true"></div>
+          <img src="assets/screenshots/phone.jpg" alt="BatteryTools phone app showing battery percentage, temperature, charging source and start alert button" width="1080" height="2340" />
+        </div>
+
+        <div class="float-card float-card--arm" aria-hidden="true">
+          <span class="float-card__icon float-card__icon--green">
+            <svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 3 8.4 7 10 4-1.6 7-5.6 7-10V6l-7-3Z" /><path d="m9 12 2 2 4-4" /></svg>
+          </span>
+          <div>
+            <strong>Alert armed</strong>
+            <small>Watching the power state</small>
+          </div>
+        </div>
+
+        <div class="float-card float-card--watch" aria-hidden="true">
+          <span class="float-card__icon float-card__icon--blue">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" /><path d="M12 9v3l2 1.5" /><path d="M9 3h6M9 21h6" /></svg>
+          </span>
+          <div>
+            <strong>Watch notified</strong>
+            <small>Alarm mirrored to Wear OS</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section container" id="features">
+      <div class="section__head reveal">
+        <span class="eyebrow">Why BatteryTools</span>
+        <h2>Quiet while charging. <span class="grad">Loud</span> when it isn't.</h2>
+        <p>Every safety net you need, armed from a single screen.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="card reveal">
+          <span class="card__icon card__icon--green">
+            <svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 3 8.4 7 10 4-1.6 7-5.6 7-10V6l-7-3Z" /><path d="m9 12 2 2 4-4" /></svg>
+          </span>
+          <h3>Anti-theft alarm</h3>
+          <p>A high-volume alarm fires the moment the charging cable is disconnected. The thief gets attention, not a clean getaway.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon card__icon--red">
+            <svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5Z" /><path d="M8 9h8M8 12h5" /></svg>
+          </span>
+          <h3>Auto SMS alert</h3>
+          <p>Send a predefined message to a trusted number the instant the charger drops, even if you are asleep or away.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon card__icon--violet">
+            <svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z" /></svg>
+          </span>
+          <h3>Emergency call</h3>
+          <p>Optionally dial a trusted contact automatically. One switch turns your phone into a panic button.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon card__icon--blue">
+            <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="3" /><path d="M11 5h2" /><circle cx="12" cy="14" r="4" /></svg>
+          </span>
+          <h3>Wear OS mirror</h3>
+          <p>Battery stats sync to your watch. When the phone is unplugged, the watch raises its own alert.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon card__icon--amber">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="2" /><rect x="14" y="4" width="7" height="7" rx="2" /><rect x="3" y="15" width="7" height="5" rx="2" /><rect x="14" y="15" width="7" height="5" rx="2" /></svg>
+          </span>
+          <h3>Glance widget</h3>
+          <p>A modern home screen widget shows charge, temperature, wattage and charging source at a glance.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon card__icon--teal">
+            <svg viewBox="0 0 24 24"><path d="M4 17V9m5 8V5m5 12v-6m5 6V7" /><path d="M3 21h18" /></svg>
+          </span>
+          <h3>Battery health lab</h3>
+          <p>Capacity, technology, health, voltage, current and wattage — the numbers your system hides, in one place.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCREENS -->
+    <section class="section container" id="screens">
+      <div class="section__head reveal">
+        <span class="eyebrow">Gallery</span>
+        <h2>Three surfaces, <span class="grad">one</span> guard.</h2>
+        <p>Tap any screenshot to zoom.</p>
+      </div>
+
+      <div class="tabs reveal" role="tablist" aria-label="Screenshot categories">
+        <button class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-phone" id="tab-phone" data-tab="phone">Phone app</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-wear" id="tab-wear" data-tab="wear">Wear OS</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-widget" id="tab-widget" data-tab="widget">Home widget</button>
+      </div>
+
+      <div class="panels reveal">
+        <div class="panel is-active" id="panel-phone" role="tabpanel" aria-labelledby="tab-phone">
+          <div class="panel__stage panel__stage--phone">
+            <div class="phone" data-lightbox="assets/screenshots/phone.jpg" data-caption="BatteryTools phone app">
+              <div class="phone__punch" aria-hidden="true"></div>
+              <img src="assets/screenshots/phone.jpg" alt="Phone app with battery percentage, temperature, charging stats and Start Alert button" width="1080" height="2340" loading="lazy" />
+            </div>
+          </div>
+          <div class="panel__copy">
+            <h3>Everything, one glance</h3>
+            <p>The main screen reads like a dashboard: charge ring, temperature, charging source, remaining time, volts, amps and watts.</p>
+            <ul class="check-list">
+              <li>Start or stop the alarm with one tap</li>
+              <li>Live charging source detection: USB, AC or wireless</li>
+              <li>Battery capacity, technology and health readout</li>
+              <li>Notification permission nudge, handled inline</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panel" id="panel-wear" role="tabpanel" aria-labelledby="tab-wear" hidden>
+          <div class="panel__stage panel__stage--watch">
+            <div class="watch" data-lightbox="assets/screenshots/wearos.png" data-caption="BatteryTools for Wear OS">
+              <span class="watch__crown" aria-hidden="true"></span>
+              <div class="watch__face">
+                <img src="assets/screenshots/wearos.png" alt="Wear OS app showing battery percentage and charging stats" width="450" height="450" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <div class="panel__copy">
+            <h3>Your wrist stays informed</h3>
+            <p>The wearable module mirrors the phone's battery data over the Wearable API, so the numbers live on your wrist.</p>
+            <ul class="check-list">
+              <li>Battery percentage, temperature, current, voltage and wattage</li>
+              <li>Charging source and time remaining</li>
+              <li>Full-screen alert on the watch when the phone is unplugged</li>
+              <li>Clear states when no phone or app is paired</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panel" id="panel-widget" role="tabpanel" aria-labelledby="tab-widget" hidden>
+          <div class="panel__stage panel__stage--widget">
+            <div class="home-screen" data-lightbox="assets/screenshots/widget.png" data-caption="BatteryTools Glance widget on the home screen">
+              <span class="home-screen__wallpaper" aria-hidden="true"></span>
+              <div class="home-screen__status" aria-hidden="true">
+                <span>9:41</span>
+                <span class="home-screen__status-icons">
+                  <svg viewBox="0 0 24 24"><path d="M4 18v-4M9 18v-7M14 18V7M19 18V4" /></svg>
+                  <svg viewBox="0 0 24 24"><path d="M2.5 9.5a14 14 0 0 1 19 0M6 13a9 9 0 0 1 12 0M9.5 16.5a4 4 0 0 1 5 0" /><circle cx="12" cy="19.5" r="0.9" /></svg>
+                  <svg viewBox="0 0 24 24"><rect x="2" y="7.5" width="17" height="9" rx="2.5" /><path d="M21 10.5v3" /><rect x="4" y="9.5" width="10" height="5" rx="1" /></svg>
+                </span>
+              </div>
+              <div class="home-screen__date" aria-hidden="true">Fri, 27 Nov · 24°</div>
+              <div class="home-screen__widget">
+                <img src="assets/screenshots/widget.png" alt="BatteryTools Glance widget showing 41 percent and 33.3 degrees" width="586" height="553" loading="lazy" />
+              </div>
+              <div class="home-screen__icons" aria-hidden="true">
+                <span class="app-icon app-icon--c1"></span>
+                <span class="app-icon app-icon--c2 app-icon--ring"></span>
+                <span class="app-icon app-icon--c3"></span>
+                <span class="app-icon app-icon--c4 app-icon--bar"></span>
+                <span class="app-icon app-icon--c5 app-icon--tri"></span>
+                <span class="app-icon app-icon--c6"></span>
+                <span class="app-icon app-icon--c7 app-icon--ring"></span>
+                <span class="app-icon app-icon--c8"></span>
+              </div>
+              <div class="home-screen__dock" aria-hidden="true">
+                <span class="app-icon app-icon--c9"></span>
+                <span class="app-icon app-icon--c10"></span>
+                <span class="app-icon app-icon--c11"></span>
+                <span class="app-icon app-icon--c12"></span>
+              </div>
+            </div>
+          </div>
+          <div class="panel__copy">
+            <h3>Stats without opening the app</h3>
+            <p>A Jetpack Glance widget keeps battery health and the alert state on your home screen, refreshed by a foreground monitor.</p>
+            <ul class="check-list">
+              <li>Charge level and charging state at a glance</li>
+              <li>Temperature and power figures</li>
+              <li>Tap to jump straight into the app</li>
+              <li>Matches the app's clean, modern styling</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section container" id="how">
+      <div class="section__head reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>Armed in <span class="grad">four</span> steps.</h2>
+      </div>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__num">01</span>
+          <h3>Plug in and arm</h3>
+          <p>Connect the charger, open BatteryTools and tap <em>Start Alert</em>. A foreground service starts watching the power state.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">02</span>
+          <h3>Set your contacts</h3>
+          <p>In settings, enable SMS or call alerts and add a trusted number. Choose which charger types should trigger.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">03</span>
+          <h3>Cable pulled</h3>
+          <p>The service detects the disconnect and raises a full-screen alarm that bypasses Do Not Disturb, with vibration.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">04</span>
+          <h3>Everyone knows</h3>
+          <p>Your contact gets an SMS or a call, and the watch mirrors the alert. Stop it from the phone with one tap.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- WEAR SPLIT -->
+    <section class="section container split" id="wear">
+      <div class="split__copy reveal">
+        <span class="eyebrow">Wear OS</span>
+        <h2>The alarm follows you to your <span class="grad">wrist</span>.</h2>
+        <p>
+          Pair the wearable APK with the phone app and battery stats flow over Google Play Services.
+          If someone grabs the phone, your watch tells you before you even look at the screen.
+        </p>
+        <div class="mini-grid">
+          <div class="mini"><strong>Live sync</strong><span>Battery data pushed phone → watch</span></div>
+          <div class="mini"><strong>Full-screen alert</strong><span>Wear alert activity on disconnect</span></div>
+          <div class="mini"><strong>Round-first UI</strong><span>Built for circular displays</span></div>
+          <div class="mini"><strong>Pairing states</strong><span>Clear messages when offline</span></div>
+        </div>
+        <a class="btn btn--primary btn--sm" href="#download">Download Wear APK</a>
+      </div>
+
+      <div class="split__visual reveal">
+        <div class="watch watch--lg" data-lightbox="assets/screenshots/wearos.png" data-caption="BatteryTools for Wear OS">
+          <span class="watch__crown" aria-hidden="true"></span>
+          <div class="watch__face">
+            <img src="assets/screenshots/wearos.png" alt="Wear OS battery dashboard" width="450" height="450" loading="lazy" />
+          </div>
+        </div>
+        <div class="glow-ring" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- WIDGET SPLIT -->
+    <section class="section container split split--reverse" id="widget">
+      <div class="split__copy reveal">
+        <span class="eyebrow">Home screen widget</span>
+        <h2>Battery health, <span class="grad">zero taps</span>.</h2>
+        <p>
+          The Glance-powered widget keeps the essentials visible without opening the app.
+          It updates with the monitoring service, so what you see matches what the alarm sees.
+        </p>
+        <div class="mini-grid">
+          <div class="mini"><strong>Charge level</strong><span>Percentage and state</span></div>
+          <div class="mini"><strong>Temperature</strong><span>Thermal readout in °C</span></div>
+          <div class="mini"><strong>Power</strong><span>Voltage, current, wattage</span></div>
+          <div class="mini"><strong>Alert toggle</strong><span>Arm or stop from the widget</span></div>
+        </div>
+      </div>
+
+      <div class="split__visual reveal">
+        <div class="home-screen home-screen--lg" data-lightbox="assets/screenshots/widget.png" data-caption="BatteryTools Glance widget on the home screen">
+          <span class="home-screen__wallpaper" aria-hidden="true"></span>
+          <div class="home-screen__status" aria-hidden="true">
+            <span>9:41</span>
+            <span class="home-screen__status-icons">
+              <svg viewBox="0 0 24 24"><path d="M4 18v-4M9 18v-7M14 18V7M19 18V4" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M2.5 9.5a14 14 0 0 1 19 0M6 13a9 9 0 0 1 12 0M9.5 16.5a4 4 0 0 1 5 0" /><circle cx="12" cy="19.5" r="0.9" /></svg>
+              <svg viewBox="0 0 24 24"><rect x="2" y="7.5" width="17" height="9" rx="2.5" /><path d="M21 10.5v3" /><rect x="4" y="9.5" width="10" height="5" rx="1" /></svg>
+            </span>
+          </div>
+          <div class="home-screen__date" aria-hidden="true">Fri, 27 Nov · 24°</div>
+          <div class="home-screen__widget">
+            <img src="assets/screenshots/widget.png" alt="BatteryTools Glance widget showing 41 percent and 33.3 degrees" width="586" height="553" loading="lazy" />
+          </div>
+          <div class="home-screen__icons" aria-hidden="true">
+            <span class="app-icon app-icon--c1"></span>
+            <span class="app-icon app-icon--c2 app-icon--ring"></span>
+            <span class="app-icon app-icon--c3"></span>
+            <span class="app-icon app-icon--c4 app-icon--bar"></span>
+            <span class="app-icon app-icon--c5 app-icon--tri"></span>
+            <span class="app-icon app-icon--c6"></span>
+            <span class="app-icon app-icon--c7 app-icon--ring"></span>
+            <span class="app-icon app-icon--c8"></span>
+          </div>
+          <div class="home-screen__dock" aria-hidden="true">
+            <span class="app-icon app-icon--c9"></span>
+            <span class="app-icon app-icon--c10"></span>
+            <span class="app-icon app-icon--c11"></span>
+            <span class="app-icon app-icon--c12"></span>
+          </div>
+        </div>
+        <div class="glow-ring glow-ring--amber" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section class="section container" id="download">
+      <div class="section__head reveal">
+        <span class="eyebrow">Download</span>
+        <h2>Grab the <span class="grad">latest</span> release.</h2>
+        <p>Two APKs, published together on GitHub. Version <span id="releaseVersion">1.1.0</span>.</p>
+      </div>
+
+      <div class="download-grid">
+        <article class="download-card reveal">
+          <div class="download-card__top">
+            <span class="download-card__icon download-card__icon--green">
+              <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="3" /><path d="M11 5h2" /></svg>
+            </span>
+            <span class="tag tag--green">Android phone</span>
+          </div>
+          <h3>BatteryTools</h3>
+          <p>The main app: alarm service, emergency SMS and call, settings, widget host.</p>
+          <ul class="meta">
+            <li><span>File</span><code>app-release.apk</code></li>
+            <li><span>Size</span><strong data-size="phone">32.5 MB</strong></li>
+            <li><span>Requires</span><strong>Android 14+</strong></li>
+          </ul>
+          <a class="btn btn--primary btn--block" data-download="phone" href="https://github.com/rajdeepvaghela/BatteryTools/releases/latest/download/app-release.apk">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 19h14" /></svg>
+            Download phone APK
+          </a>
+        </article>
+
+        <article class="download-card reveal">
+          <div class="download-card__top">
+            <span class="download-card__icon download-card__icon--blue">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" /><path d="M12 9v3l2 1.5" /><path d="M9 3h6M9 21h6" /></svg>
+            </span>
+            <span class="tag tag--blue">Wear OS</span>
+          </div>
+          <h3>BatteryTools for Wear</h3>
+          <p>The companion app: live battery stats and full-screen alerts on your wrist.</p>
+          <ul class="meta">
+            <li><span>File</span><code>wearable-release.apk</code></li>
+            <li><span>Size</span><strong data-size="wear">28.0 MB</strong></li>
+            <li><span>Requires</span><strong>Wear OS 3+</strong></li>
+          </ul>
+          <a class="btn btn--ghost btn--block" data-download="wear" href="https://github.com/rajdeepvaghela/BatteryTools/releases/latest/download/wearable-release.apk">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 19h14" /></svg>
+            Download Wear APK
+          </a>
+        </article>
+      </div>
+
+      <div class="install-note reveal">
+        <span class="install-note__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 8v5m0 3h.01" /></svg>
+        </span>
+        <div>
+          <strong>Installing from GitHub?</strong>
+          <p>Android asks you to allow installs from your browser the first time. Enable the permission, install the phone APK, then sideload the Wear APK with ADB or your watch's pairing tool.</p>
+          <code class="code-line">adb install wearable-release.apk</code>
+        </div>
+        <a class="text-link" href="https://github.com/rajdeepvaghela/BatteryTools/releases/latest" target="_blank" rel="noopener">All releases →</a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section container" id="faq">
+      <div class="section__head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Small print, <span class="grad">plain</span> words.</h2>
+      </div>
+
+      <div class="faq reveal">
+        <details>
+          <summary>Does the alarm work when the phone is locked?</summary>
+          <p>Yes. The alert uses a full-screen intent that wakes the display and bypasses Do Not Disturb. Grant the notification permission and disable battery optimisation for the app for the most reliable results.</p>
+        </details>
+        <details>
+          <summary>Can I choose which charger types trigger the alarm?</summary>
+          <p>Yes. Settings has separate checkboxes for USB, wireless charger and AC adapter. Only the sources you enable will raise the alert.</p>
+        </details>
+        <details>
+          <summary>Will it survive a reboot?</summary>
+          <p>The app holds the <code>RECEIVE_BOOT_COMPLETED</code> permission, so monitoring can restart after a restart. Re-arm the alert after a reboot if your device is aggressive about background services.</p>
+        </details>
+        <details>
+          <summary>Which permissions does it need?</summary>
+          <p>SMS, phone calls, notifications, vibrate, foreground service and boot completed. Each maps to a feature you switch on yourself — nothing is sent unless you enable it.</p>
+        </details>
+        <details>
+          <summary>Is it free and open source?</summary>
+          <p>Yes. The full source, build workflow and release APKs live in the GitHub repository under its included license.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- TECH STRIP -->
+    <section class="section container">
+      <div class="tech-strip reveal">
+        <span>Built with</span>
+        <ul>
+          <li>Kotlin</li>
+          <li>Jetpack Compose</li>
+          <li>Wear OS</li>
+          <li>Glance</li>
+          <li>DataStore</li>
+          <li>LifecycleService</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/icon.png" alt="" width="32" height="32" />
+        <div>
+          <strong>BatteryTools</strong>
+          <span>Anti-theft alarm for your charger.</span>
+        </div>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#features">Features</a>
+        <a href="#screens">Screens</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/rajdeepvaghela/BatteryTools" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/rajdeepvaghela/BatteryTools/releases/latest" target="_blank" rel="noopener">Releases</a>
+      </nav>
+      <p class="footer__copy">© <span id="year">2026</span> BatteryTools. Built by Rajdeep Vaghela.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close preview">×</button>
+    <figure>
+      <img id="lightboxImage" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -5,17 +5,17 @@ BatteryTools is a security-focused Android application designed to prevent devic
 <table>
   <tr>
     <td rowspan="2" width="50%">
-      <img src="/screenshots/Battery_Tools.jpg" alt="App">
+      <img src="website/assets/screenshots/phone.jpg" alt="App">
     </td>
     <td width="50%">
       Wear OS
-      <img src="/screenshots/WearOS.png" alt="Watch">
+      <img src="website/assets/screenshots/wearos.png" alt="Watch">
     </td>
   </tr>
   <tr>
     <td>
       Homescreen Widget
-      <img src="/screenshots/Widget_Home.png" alt="Widget">
+      <img src="website/assets/screenshots/widget.png" alt="Widget">
     </td>
   </tr>
 </table>
