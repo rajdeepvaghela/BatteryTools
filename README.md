@@ -2,6 +2,12 @@
 
 BatteryTools is a security-focused Android application designed to prevent device theft by triggering a loud alarm and notifying emergency contacts the moment the device is unplugged from a power source. It features a seamless integration between the smartphone and Wear OS devices to ensure the user is alerted regardless of where their phone is.
 
+<p align="center">
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/rajdeepvaghela/BatteryTools">
+    <img src="website/assets/badge_obtainium.svg" alt="Get it on Obtainium" height="60">
+  </a>
+</p>
+
 <table>
   <tr>
     <td rowspan="2" width="50%">
